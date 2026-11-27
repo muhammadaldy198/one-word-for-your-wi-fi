@@ -1,0 +1,7 @@
+import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
+
+// Kirana: satu kata status mesin — layar yang tak pernah selesai mencari.
+const target = "/output/entry.txt";
+mkdirSync("/output", { recursive: true });
+writeFileSync(target, "Searching", "utf8");
+chmodSync(target, 0o644);
